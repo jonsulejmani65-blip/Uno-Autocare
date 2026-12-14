@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_build/
+Disallow: /_dist/
+
+Sitemap: https://unoautocare.ch/sitemap.xml
